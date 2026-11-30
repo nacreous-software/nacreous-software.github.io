@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plicary — a file manager for the Mac</title>
+  <meta name="description" content="Plicary is a file manager for macOS with a folder tree, two panes, tabs, folder formats and shortcuts you can make your own.">
+  <link rel="icon" type="image/png" href="images/favicon-64.png">
+  <link rel="apple-touch-icon" href="images/icon-256.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="images/icon-256.png" alt="">Plicary</a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#first-run">First Run</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <img class="icon" src="images/icon-512.png" alt="Plicary icon">
+      <h1>Plicary</h1>
+      <p class="lead">A file manager for the Mac, with a folder tree, two panes and tabs, and every list, menu and key set up the way you work.</p>
+      <div class="download">
+        <span class="badge">Beta</span><br>
+        <!-- The newest release's DMG, under the same name every time. -->
+        <a class="button" href="https://github.com/nacreous-software/updates/releases/latest/download/Plicary.dmg">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 17h12"/></svg>
+          Download for Mac
+        </a>
+        <!-- release.sh writes the version here. -->
+        <p class="meta">Version <span id="version">0.5.0 beta 1</span> · macOS 15 Sequoia or later · Apple silicon and Intel</p>
+      </div>
+    </div>
+
+    <section class="soft" id="features">
+      <div class="wrap">
+        <h2>Everything in view</h2>
+        <p class="intro">The folder tree beside the lists, two panes for moving things from one place to another, and as many tabs in each as you need.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Folder Tree</h3>
+            <p>Home, Desktop, Documents, Downloads, Applications, Favorites, cloud services, drives and network computers, in one tree you arrange yourself.</p>
+          </div>
+          <div class="card">
+            <h3>Two panes and tabs</h3>
+            <p>Side by side or one above the other, each pane with its own tabs. Save a window layout and come back to it.</p>
+          </div>
+          <div class="card">
+            <h3>Folder Formats</h3>
+            <p>Each folder, or each kind of folder, keeps its own columns, sort order, grouping and item shape.</p>
+          </div>
+          <div class="card">
+            <h3>Every file below a folder</h3>
+            <p>Normal, Nested, Mixed and Flat listings: open folders in place, or list everything inside a folder at once.</p>
+          </div>
+          <div class="card">
+            <h3>Find and rename</h3>
+            <p>A filter bar, find as you type, and Batch Rename for many files together.</p>
+          </div>
+          <div class="card">
+            <h3>Copies you can follow</h3>
+            <p>Long copies and moves show their progress and can be paused. When names clash, you choose what to keep, file by file.</p>
+          </div>
+          <div class="card">
+            <h3>Network and cloud</h3>
+            <p>Connect to servers and browse their shares. iCloud Drive, OneDrive and other cloud folders show what's downloaded, and download on demand.</p>
+          </div>
+          <div class="card">
+            <h3>Preview and Info</h3>
+            <p>The Viewer Pane shows a preview of the selected file and its information, beside the lists.</p>
+          </div>
+          <div class="card">
+            <h3>Yours to change</h3>
+            <p>Toolbars, menus and keyboard shortcuts. Every command is a line of JavaScript, like <code>pl.go({ up: true })</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="first-run">
+      <div class="wrap">
+        <h2>The first time you open it</h2>
+        <p class="intro">macOS asks before an app can reach some of your files and other apps. Plicary explains each permission in its Permissions window, and macOS asks the first time a feature needs it.</p>
+        <dl class="terms">
+          <div>
+            <dt>Full Disk Access</dt>
+            <dd>Without it, the Trash and the folders of Mail, Messages, Safari and other apps look empty. It's the one permission you turn on yourself, in System Settings.</dd>
+          </div>
+          <div>
+            <dt>Files and Folders</dt>
+            <dd>macOS asks the first time Plicary opens Desktop, Documents, Downloads, a removable disk or a network volume.</dd>
+          </div>
+          <div>
+            <dt>Automation: Finder</dt>
+            <dd>Reveal in Finder, Get Info in Finder and Empty Trash are asked of Finder.</dd>
+          </div>
+          <div>
+            <dt>Local Network</dt>
+            <dd>Only when Plicary looks for the computers and devices on your network.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="soft" id="updates">
+      <div class="wrap">
+        <h2>Updates by themselves</h2>
+        <p class="intro">Download Plicary once. After that it looks for new versions, downloads them and installs them, each one signed and checked before it's put in place. You can change how in Settings › System › Updates.</p>
+        <p class="intro">Plicary is in beta. Tell us what works and what doesn't at <a href="mailto:plicary@nacreous.dev">plicary@nacreous.dev</a>, or with Help › Send Feedback in the app.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Copyright © 2026 Nacreous. All rights reserved.</span>
+      <nav>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:plicary@nacreous.dev">Contact</a>
+        <a href="../">Nacreous</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

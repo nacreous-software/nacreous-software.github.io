@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plicary Privacy</title>
+  <meta name="description" content="What Plicary does with your information: it collects none.">
+  <link rel="icon" type="image/png" href="images/favicon-64.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="images/icon-256.png" alt="">Plicary</a>
+      <nav>
+        <a href="./#features">Features</a>
+        <a href="./#first-run">First Run</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap text">
+    <h1>Privacy</h1>
+    <p class="updated">Last updated 30 November 2026</p>
+
+    <p>Plicary works with the files on your Mac and on the servers you connect it to. It doesn't collect information about you or your files, and it doesn't send any to Nacreous or to anyone else.</p>
+
+    <h2>What stays on your Mac</h2>
+    <ul>
+      <li>Your settings, favorites, shortcuts and folder formats, in <code>~/Library/Application Support/Plicary</code>.</li>
+      <li>The log of file operations, in <code>~/Library/Logs/Plicary</code>. It is there for you; Plicary never sends it anywhere.</li>
+      <li>Passwords for network servers, in your Mac's keychain, when you choose to keep them.</li>
+    </ul>
+
+    <h2>What goes over the network</h2>
+    <ul>
+      <li><strong>Updates.</strong> Plicary asks <code>updates.nacreous.dev</code> whether there is a new version, and downloads it from there or from GitHub. The request carries what any web request does (your IP address, and Plicary's version); no profile of your Mac is sent. You can turn the checks off in Settings › System › Updates.</li>
+      <li><strong>Servers you connect to.</strong> Plicary talks to the file servers you open, and looks for computers on your local network only when you ask it to.</li>
+      <li><strong>Feedback.</strong> Help › Send Feedback starts a message in your own mail app. Nothing is sent until you send it.</li>
+    </ul>
+
+    <h2>This website</h2>
+    <p>This site has no cookies, analytics or trackers. It is served by GitHub Pages, and the download comes from GitHub; GitHub may keep the usual logs of those requests under its own privacy statement.</p>
+
+    <h2>Questions</h2>
+    <p>Write to <a href="mailto:plicary@nacreous.dev">plicary@nacreous.dev</a>.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Copyright © 2026 Nacreous. All rights reserved.</span>
+      <nav>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:plicary@nacreous.dev">Contact</a>
+        <a href="../">Nacreous</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
