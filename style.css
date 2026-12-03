@@ -146,6 +146,27 @@ section .intro {
   color: var(--text-soft);
 }
 
+/* Features with a picture: the text left and right of it in turn. A click
+   on a picture shows it in full size. */
+.tour { display: grid; gap: 56px; margin-bottom: 64px; }
+.stop {
+  display: grid;
+  grid-template-columns: 1fr 2.2fr;
+  gap: 36px;
+  align-items: center;
+}
+.stop:nth-child(even) { grid-template-columns: 2.2fr 1fr; }
+.stop:nth-child(even) > a { order: -1; }
+.stop h3 { margin: 0 0 8px; font-size: 22px; letter-spacing: -0.015em; line-height: 1.25; }
+.stop p { margin: 0; font-size: 16px; color: var(--text-soft); }
+.stop img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08), 0 10px 30px rgba(0, 0, 0, 0.14);
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -214,6 +235,9 @@ footer nav { display: flex; gap: 20px; }
 footer a { color: var(--text-soft); }
 
 @media (max-width: 820px) {
+  .tour { gap: 44px; }
+  .stop, .stop:nth-child(even) { grid-template-columns: 1fr; gap: 18px; }
+  .stop:nth-child(even) > a { order: 0; }
   .grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 560px) {
