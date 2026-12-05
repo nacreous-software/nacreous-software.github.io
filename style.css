@@ -157,6 +157,10 @@ section .intro {
 }
 .stop:nth-child(even) { grid-template-columns: 2.2fr 1fr; }
 .stop:nth-child(even) > a { order: -1; }
+/* A stop with two pictures side by side: the text above them, at full width. */
+.stop.wide { grid-template-columns: 1fr; gap: 22px; }
+.stop.wide > div:first-child { max-width: 720px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .stop h3 { margin: 0 0 8px; font-size: 22px; letter-spacing: -0.015em; line-height: 1.25; }
 .stop p { margin: 0; font-size: 16px; color: var(--text-soft); }
 .stop img {
@@ -241,6 +245,7 @@ footer a { color: var(--text-soft); }
   .grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 560px) {
+  .pair { grid-template-columns: 1fr; }
   body { font-size: 16px; }
   .wrap { padding: 0 16px; }
   .top nav { gap: 14px; }
