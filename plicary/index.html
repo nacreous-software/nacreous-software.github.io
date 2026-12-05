@@ -3,8 +3,44 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Plicary — a file manager for the Mac</title>
-  <meta name="description" content="Plicary is a file manager for macOS with a folder tree, two panes, tabs, folder formats and shortcuts you can make your own.">
+  <title>Plicary — macOS file manager with a folder tree view</title>
+  <meta name="description" content="Plicary is a macOS file manager with a folder tree view, two panes and tabs. Search, preview and batch rename files on your Mac, with folder formats and shortcuts you can make your own.">
+  <link rel="canonical" href="https://nacreous.dev/plicary/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nacreous">
+  <meta property="og:title" content="Plicary — macOS file manager with a folder tree view">
+  <meta property="og:description" content="Plicary is a macOS file manager with a folder tree view, two panes and tabs. Search, preview and batch rename files on your Mac, with folder formats and shortcuts you can make your own.">
+  <meta property="og:url" content="https://nacreous.dev/plicary/">
+  <meta property="og:image" content="https://nacreous.dev/plicary/images/screenshot.png">
+  <meta property="og:image:width" content="2880">
+  <meta property="og:image:height" content="1400">
+  <meta property="og:image:alt" content="Plicary's window: the folder tree at the left, and two panes of files with their tabs">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- No version here: the one under the Download button is the only one to change. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Plicary",
+    "description": "Plicary is a macOS file manager with a folder tree view, two panes and tabs. Search, preview and batch rename files on your Mac, with folder formats and shortcuts you can make your own.",
+    "url": "https://nacreous.dev/plicary/",
+    "image": "https://nacreous.dev/plicary/images/icon-512.png",
+    "screenshot": "https://nacreous.dev/plicary/images/screenshot.png",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "macOS 15 or later",
+    "featureList": [
+      "Folder tree view",
+      "Two panes and tabs",
+      "Folder formats",
+      "File preview and information",
+      "Search by name and contents",
+      "Batch rename",
+      "Custom toolbars, menus and keyboard shortcuts"
+    ],
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "publisher": { "@type": "Organization", "name": "Nacreous", "url": "https://nacreous.dev/" }
+  }
+  </script>
   <link rel="icon" type="image/png" href="images/favicon-64.png">
   <link rel="apple-touch-icon" href="images/icon-256.png">
   <link rel="stylesheet" href="../style.css">
@@ -25,7 +61,7 @@
     <div class="wrap hero">
       <img class="icon" src="images/icon-512.png" alt="Plicary icon">
       <h1>Plicary</h1>
-      <p class="lead">A file manager for the Mac, with a folder tree, two panes and tabs, and every list, menu and key set up the way you work.</p>
+      <p class="lead">A macOS file manager with a folder tree view, two panes and tabs, and every list, menu and key set up the way you work.</p>
       <div class="download">
         <span class="badge">Beta</span><br>
         <!-- The newest release's DMG, under the same name every time. -->
@@ -48,6 +84,16 @@
         <h2>Everything in view</h2>
         <p class="intro">The folder tree beside the lists, two panes for moving things from one place to another, and as many tabs in each as you need.</p>
         <div class="tour">
+          <div class="stop wide">
+            <div>
+              <h3>One folder, any way you like</h3>
+              <p>Both windows show the same folder. Keep the Folder Tree as plain as a sidebar, or open it into a full tree with lines. Give each pane its own list: names alone, thumbnails, tiles, or columns with bars behind the sizes and dates, icons in the headers and the sizes and counts of folders. Any of them can open the folders in place.</p>
+            </div>
+            <div class="pair">
+              <a href="images/customizable-sidebar.png"><img src="images/customizable-sidebar.png" width="735" height="846" loading="lazy" alt="Plicary with the Folder Tree as a plain sidebar, a list of names with the folders opened in place above, and thumbnails below"></a>
+              <a href="images/customizable-folder-tree.png"><img src="images/customizable-folder-tree.png" width="735" height="846" loading="lazy" alt="The same folder with the Folder Tree as a full tree with lines, a Detail list with bars behind dates and sizes above, and tiles below"></a>
+            </div>
+          </div>
           <div class="stop">
             <div>
               <h3>Preview and Info</h3>
